@@ -154,7 +154,7 @@ class Auto{
     
 
     acelerar(){
-        this.velocidad += 10;
+        this.velocidad += 15;
     }
 
     frenar() {
