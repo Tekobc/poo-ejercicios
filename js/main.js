@@ -136,20 +136,36 @@ persona1.mostrarSaldo(); */
     }
 } */
 
-const libro = new Libro('"Comentarios al Naucrato"', 'Rebord, Tomas', 267);
+/* const libro = new Libro('"Comentarios al Naucrato"', 'Rebord, Tomas', 267);
 const libro2 = new Libro('"El archivo de las tormentas"', 'Sanderson Brandon', 6000);
 
 libro.mostrarInfo();
-libro2.mostrarInfo();
+libro2.mostrarInfo(); */
 
 //Creo la clase Auto
 
 class Auto{
 
-    constuctor (marca, modelo)
+    constuctor (marca, modelo, velocidad)
 
     this.marca = marca
     this.modelo = modelo 
-    }
-    const auto1 = new Auto("ford", "Fiesta");
+    this.velocidad = 0
     
+
+    acelerar(){
+        this.velocidad += 10;
+    }
+
+    frenar() {
+        this.velocidad -=10;
+    }
+    }
+
+
+
+    const auto1 = new Auto("ford", "Fiesta",10);
+
+console.log("el auto marca", this.marca, "es el", this.modelo);
+
+
