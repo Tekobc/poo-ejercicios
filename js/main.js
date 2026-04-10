@@ -123,7 +123,7 @@ persona1.depositar(10);
 persona1.depositar(1);
 persona1.mostrarSaldo(); */
 
-class Libro{
+/* class Libro{
     constructor(titulo, autor, paginas)
     {
         this.titulo = titulo;
@@ -134,10 +134,22 @@ class Libro{
     mostrarInfo(){
         console.log('El libro ' + this.titulo + ' del autor ' + this.autor + ' tiene ' + this.paginas + ' páginas');
     }
-}
+} */
 
 const libro = new Libro('"Comentarios al Naucrato"', 'Rebord, Tomas', 267);
 const libro2 = new Libro('"El archivo de las tormentas"', 'Sanderson Brandon', 6000);
 
 libro.mostrarInfo();
 libro2.mostrarInfo();
+
+//Creo la clase Auto
+
+class Auto{
+
+    constuctor (marca, modelo)
+
+    this.marca = marca
+    this.modelo = modelo 
+    }
+    const auto1 = new Auto("ford", "Fiesta");
+    
